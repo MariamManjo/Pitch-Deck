@@ -1,0 +1,6 @@
+{
+  "name": "PitchCraft",
+  "description": "Interactive pitch deck guide and advanced startup presentation builder for student competitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
